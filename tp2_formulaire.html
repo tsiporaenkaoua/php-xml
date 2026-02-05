@@ -10,9 +10,34 @@
     <h1>Formulaire de patients</h1>
     
     <form action="tp2_traitement.php" method="post">
-        <label for="nom">Nom :</label>
-        <input type="text" id="nom" name="nom" required><br><br>
-        <input type="submit" value="Soumettre">
+
+        <label >Type : </label>
+        <select name="type" required>
+            <option value="">--Choisir--</option>
+            <option value="Particulier">Particulier</option>
+            <option value="Entreprise">Entreprise</option>
+        </select>
+        <br><br>
+        
+        <h3>Informations du particulier</h3>
+        <label>Nom :</label>
+        <input type="text" name="nom"><br><br>
+        <label>Prénom :</label>
+        <input type="text" name="prenom"><br><br>
+
+        <h3>Informations de l'entreprise</h3>
+        <label>Raison sociale :</label>
+        <input type="text" name="raisonSociale"><br><br>
+        <label>SIRET :</label>
+        <input type="text" name="siret"><br><br>
+
+        <h3>Informations communes</h3>
+        <label>Email</label>
+        <input type="email" name="email" required><br><br>
+        <label>Telephone</label>
+        <input type="text" name="telephone" required><br><br>
+
+        <button type="submit">Ajouter</button>
     </form> 
 </body>
 </html>
